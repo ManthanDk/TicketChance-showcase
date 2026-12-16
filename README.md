@@ -12,7 +12,7 @@ The opening screen shows Vande Bharat and Rajdhani trains taking turns, under a 
 
 ## What it does
 
-- **Before you book:** enter a train, class, date and waitlist number to see the chance, the reasons behind it, whether tatkal is worth trying, and other trains around the same time.
+- **Before you book:** enter your cities, train, class, date and passengers to see the waitlist you would get, the chance, the reasons behind it, whether tatkal is worth trying, and other trains on your route.
 - **Check my PNR:** see the chance for a ticket you already hold, each passenger's status, and the train's position on the day of travel.
 
 Sample PNRs to try: `4528193067`, `2417650938`, `8341926507`, `6254019388`.
