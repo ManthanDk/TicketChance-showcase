@@ -8,6 +8,8 @@ This is a portfolio demo. It runs on made-up sample data, is not connected to In
 
 ![Opening screen](screenshots/home.png)
 
+The opening screen shows Vande Bharat and Rajdhani trains taking turns, under a sky that follows your clock.
+
 ## What it does
 
 - **Before you book:** enter a train, class, date and waitlist number to see the chance, the reasons behind it, whether tatkal is worth trying, and other trains around the same time.
